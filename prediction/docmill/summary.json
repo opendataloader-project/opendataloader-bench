@@ -1,0 +1,9 @@
+{
+    "engine_name": "docmill",
+    "engine_version": "0.1.0",
+    "processor": "12th Gen Intel(R) Core(TM) i5-12450HX",
+    "document_count": 200,
+    "total_elapsed": 5.934100389480591,
+    "elapsed_per_doc": 0.029670501947402953,
+    "date": "2026-12-23"
+}

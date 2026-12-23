@@ -20,8 +20,9 @@ The evaluation pipeline is modular—add new engines, corpora, or metrics with m
 | Engine                      | Overall   | Reading Order | Table     | Heading   | Speed (s/page) | License     |
 |-----------------------------|-----------|---------------|-----------|-----------|----------------|-------------|
 | **opendataloader [hybrid]** | **0.907** | **0.934**     | **0.928** | 0.821     | 0.463          | Apache-2.0  |
+| docmill                     | 0.887     | 0.919         | 0.779     | **0.832** | 0.030          | MIT/Apache-2.0 |
 | nutrient                    | 0.885     | 0.925         | 0.708     | 0.819     | **0.008**      | Commercial  |
-| docling                     | 0.882     | 0.898         | 0.887     | **0.824** | 0.762          | MIT         |
+| docling                     | 0.882     | 0.898         | 0.887     | 0.824     | 0.762          | MIT         |
 | marker                      | 0.861     | 0.890         | 0.808     | 0.796     | 53.932         | GPL-3.0     |
 | unstructured [hi_res]       | 0.841     | 0.904         | 0.588     | 0.749     | 3.008          | Apache-2.0  |
 | edgeparse                   | 0.837     | 0.894         | 0.717     | 0.706     | 0.036          | Apache-2.0  |
@@ -47,6 +48,7 @@ Detailed JSON outputs live alongside each engine and capture the exact metric va
 - [prediction/docling/evaluation.json](prediction/docling/evaluation.json)
 - [prediction/marker/evaluation.json](prediction/marker/evaluation.json)
 - [prediction/edgeparse/evaluation.json](prediction/edgeparse/evaluation.json)
+- [prediction/docmill/evaluation.json](prediction/docmill/evaluation.json)
 - [prediction/nutrient/evaluation.json](prediction/nutrient/evaluation.json)
 - [prediction/mineru/evaluation.json](prediction/mineru/evaluation.json)
 - [prediction/pymupdf4llm/evaluation.json](prediction/pymupdf4llm/evaluation.json)
@@ -135,6 +137,8 @@ Want to run this benchmark yourself or add a new engine? Follow the steps below.
    # All permissively-licensed engines at once
    uv sync --extra all-safe
    ```
+
+   Docmill is a Rust program, not a Python package. Build [its repository](https://github.com/eren-8/docmill) with `cargo build --release`, then put `docmill` on `PATH` or set `DOCMILL` to its location.
 
    AGPL/GPL engines (marker, MinerU, PyMuPDF) and commercial engines (nutrient) are not runnable from this repo — their parser code has been removed to avoid license/commercial-tier entanglement. Their `prediction/` results are preserved so the comparison charts still display them.
 
