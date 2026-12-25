@@ -24,12 +24,14 @@ docling = ["docling>=2.84.0"]
 markitdown = ["markitdown[pdf]>=0.1.5"]
 edgeparse = ["edgeparse"]
 liteparse = ["liteparse"]
+pdf4rag = ["pdf4rag>=0.5.1"]
 # Convenience groups
 all-safe = [
     "opendataloader-pdf[hybrid]>=2.2.1",
     "docling>=2.84.0",
     "markitdown[pdf]>=0.1.5",
     "edgeparse",
+    "pdf4rag>=0.5.1",
     "pypdf>=6.10.2",
 ]
 

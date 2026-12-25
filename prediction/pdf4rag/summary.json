@@ -1,0 +1,9 @@
+{
+    "engine_name": "pdf4rag",
+    "engine_version": "0.5.1",
+    "processor": "Apple M5",
+    "document_count": 200,
+    "total_elapsed": 0.3343660831451416,
+    "elapsed_per_doc": 0.001671830415725708,
+    "date": "2026-12-25"
+}
