@@ -19,7 +19,7 @@ The evaluation pipeline is modular—add new engines, corpora, or metrics with m
 
 | Engine                      | Overall   | Reading Order | Table     | Heading   | Speed (s/page) | License           |
 |-----------------------------|-----------|---------------|-----------|-----------|----------------|-------------------|
-| **pdf4rag**                 | **0.907** | 0.929         | 0.916     | **0.846** | **0.002**      | MIT OR Apache-2.0 |
+| **pdf4rag**                 | **0.907** | 0.929         | 0.916     | **0.846** | **0.001**      | MIT OR Apache-2.0 |
 | **opendataloader [hybrid]** | **0.907** | **0.934**     | **0.928** | 0.821     | 0.463          | Apache-2.0        |
 | nutrient                    | 0.885     | 0.925         | 0.708     | 0.819     | 0.008          | Commercial        |
 | docling                     | 0.882     | 0.898         | 0.887     | 0.824     | 0.762          | MIT               |

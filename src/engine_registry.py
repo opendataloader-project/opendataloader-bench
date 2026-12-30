@@ -18,7 +18,7 @@ ENGINES: Dict[str, str] = {
     "unstructured-hires": "0.17.2",
     "edgeparse": "0.3.0",
     "liteparse": "1.2.1",
-    "pdf4rag": "0.5.1",
+    "pdf4rag": "0.5.3.1",
 }
 
 # Data-only engines — no parser code, but prediction/ results are preserved

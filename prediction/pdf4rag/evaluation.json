@@ -1,17 +1,17 @@
 {
   "summary": {
     "engine_name": "pdf4rag",
-    "engine_version": "0.5.1",
+    "engine_version": "0.5.3.1",
     "processor": "Apple M5",
     "document_count": 200,
-    "total_elapsed": 0.3343660831451416,
-    "elapsed_per_doc": 0.001671830415725708,
-    "date": "2026-12-25"
+    "total_elapsed": 0.2782270908355713,
+    "elapsed_per_doc": 0.0013911354541778565,
+    "date": "2026-12-30"
   },
   "metrics": {
     "score": {
-      "overall_mean": 0.9074525527979591,
-      "nid_mean": 0.9294965739149673,
+      "overall_mean": 0.9074257991182225,
+      "nid_mean": 0.929443066555494,
       "nid_s_mean": 0.9270790843466805,
       "teds_mean": 0.9155392951332724,
       "teds_s_mean": 0.9257407998859137,
@@ -612,8 +612,8 @@
     {
       "document_id": "01030000000046",
       "scores": {
-        "overall": 0.9310983269800623,
-        "nid": 0.9060690002518257,
+        "overall": 0.9288318953507497,
+        "nid": 0.9015361369932006,
         "nid_s": 0.9966996699669967,
         "teds": 0.9561276537082989,
         "teds_s": 0.956989247311828,
@@ -625,8 +625,8 @@
     {
       "document_id": "01030000000047",
       "scores": {
-        "overall": 0.9191938972610665,
-        "nid": 0.890335846470185,
+        "overall": 0.9161095929430405,
+        "nid": 0.884167237834133,
         "nid_s": 1.0,
         "teds": 0.948051948051948,
         "teds_s": 0.948051948051948,
@@ -2624,5 +2624,11 @@
       },
       "prediction_available": true
     }
-  ]
+  ],
+  "speed": {
+    "total_elapsed": 0.2782270908355713,
+    "elapsed_per_doc": 0.0013911354541778565,
+    "document_count": 200,
+    "processor": "Apple M5"
+  }
 }
