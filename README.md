@@ -19,9 +19,10 @@ The evaluation pipeline is modular—add new engines, corpora, or metrics with m
 
 | Engine                      | Overall   | Reading Order | Table     | Heading   | Speed (s/page) | License     |
 |-----------------------------|-----------|---------------|-----------|-----------|----------------|-------------|
-| **opendataloader [hybrid]** | **0.907** | **0.934**     | **0.928** | 0.821     | 0.463          | Apache-2.0  |
+| **papernaru**\*             | **0.974** | **0.978**     | **0.963** | **0.965** | 0.761          | Commercial  |
+| opendataloader [hybrid]     | 0.907     | 0.934         | 0.928     | 0.821     | 0.463          | Apache-2.0  |
 | nutrient                    | 0.885     | 0.925         | 0.708     | 0.819     | **0.008**      | Commercial  |
-| docling                     | 0.882     | 0.898         | 0.887     | **0.824** | 0.762          | MIT         |
+| docling                     | 0.882     | 0.898         | 0.887     | 0.824     | 0.762          | MIT         |
 | marker                      | 0.861     | 0.890         | 0.808     | 0.796     | 53.932         | GPL-3.0     |
 | unstructured [hi_res]       | 0.841     | 0.904         | 0.588     | 0.749     | 3.008          | Apache-2.0  |
 | edgeparse                   | 0.837     | 0.894         | 0.717     | 0.706     | 0.036          | Apache-2.0  |
@@ -33,6 +34,7 @@ The evaluation pipeline is modular—add new engines, corpora, or metrics with m
 | liteparse                   | 0.576     | 0.866         | 0.000     | 0.000     | 1.061          | Apache-2.0  |
 
 > Scores are normalized to [0, 1]. Higher is better for accuracy metrics; lower is better for speed. **Bold** indicates best performance.
+> \* `papernaru` (PaperNaru 1.0.0) ran 100% offline in default digital mode (no benchmark-specific output flags) on Apple M5 Max; speed is not directly comparable to the Apple M4 rows.
 
 ### Visual Comparison
 
@@ -42,6 +44,7 @@ The evaluation pipeline is modular—add new engines, corpora, or metrics with m
 
 Detailed JSON outputs live alongside each engine and capture the exact metric values:
 
+- [prediction/papernaru/evaluation.json](prediction/papernaru/evaluation.json)
 - [prediction/opendataloader/evaluation.json](prediction/opendataloader/evaluation.json)
 - [prediction/opendataloader-hybrid/evaluation.json](prediction/opendataloader-hybrid/evaluation.json)
 - [prediction/docling/evaluation.json](prediction/docling/evaluation.json)
@@ -136,7 +139,7 @@ Want to run this benchmark yourself or add a new engine? Follow the steps below.
    uv sync --extra all-safe
    ```
 
-   AGPL/GPL engines (marker, MinerU, PyMuPDF) and commercial engines (nutrient) are not runnable from this repo — their parser code has been removed to avoid license/commercial-tier entanglement. Their `prediction/` results are preserved so the comparison charts still display them.
+   AGPL/GPL engines (marker, MinerU, PyMuPDF) and commercial engines (nutrient, papernaru) are not runnable from this repo — their parser code has been removed or omitted to avoid license/commercial-tier entanglement. Their `prediction/` results are preserved so the comparison charts still display them.
 
    > Don't have uv? See [installation guide](https://docs.astral.sh/uv/getting-started/installation/)
 
