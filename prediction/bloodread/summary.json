@@ -1,0 +1,9 @@
+{
+    "engine_name": "bloodread",
+    "engine_version": "0.4.3",
+    "processor": "AMD Ryzen 7 6800H with Radeon Graphics",
+    "document_count": 200,
+    "total_elapsed": 0.7730355262756348,
+    "elapsed_per_doc": 0.0038651776313781737,
+    "date": "2027-01-01"
+}
