@@ -28,6 +28,7 @@ DATA_ONLY_ENGINES: Dict[str, str] = {
     "mineru": "1.3.3",
     "pymupdf4llm": "0.0.17",
     "nutrient": "1.0.1",
+    "papernaru": "1.0.0",
     "opendataloader-hybrid-hydrogen": "2.2.1",
     "opendataloader-hybrid-helium": "0.2.0",
 }

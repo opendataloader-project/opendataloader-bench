@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a benchmark suite for evaluating PDF-to-Markdown conversion engines. It measures reading order accuracy (NID), table fidelity (TEDS), heading hierarchy preservation (MHS), and extraction speed across 12 parsing engines.
+This is a benchmark suite for evaluating PDF-to-Markdown conversion engines. It measures reading order accuracy (NID), table fidelity (TEDS), heading hierarchy preservation (MHS), and extraction speed across 13 parsing engines.
 
 ## Commands
 
@@ -62,7 +62,7 @@ Uses **lazy imports** via `get_engine_handler()`. Engines not installed are grac
 
 ### License Tiers
 - **Safe** (direct import): opendataloader, docling, markitdown, unstructured, edgeparse
-- **Data-only** (no code, prediction/ results only): marker (GPL), MinerU (AGPL), PyMuPDF (AGPL), nutrient/PSPDFKit (Commercial)
+- **Data-only** (no code, prediction/ results only): marker (GPL), MinerU (AGPL), PyMuPDF (AGPL), nutrient/PSPDFKit (Commercial), papernaru (Commercial)
 
 ### Directory Structure
 - `pdfs/` — Input PDF corpus (200 documents)
